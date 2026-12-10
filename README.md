@@ -1,23 +1,21 @@
-# Phone Dies at 1%
+# phone-dies-at-1-20261210
 
-[![phone-dies-at-1-20261210](https://img.shields.io/badge/phone--dies--at--1--20261210-entry-blue)](https://github.com/katsumitasachiko-afk/phone-dies-at-1-20261210)
+[![make.fun · u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29](https://make.fun/badge/u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29.svg)](https://make.fun/bounty/u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29)
+[![rank](https://make.fun/badge/u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29/katsumitasachiko-afk/phone-dies-at-1-20261210/rank.svg)](https://make.fun/bounty/u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29)
+[![reward](https://make.fun/badge/u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29/katsumitasachiko-afk/phone-dies-at-1-20261210/reward.svg)](https://make.fun/bounty/u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29)
 
-This entry is a one-line joke for the Phone Dies at 1% contest. The sentence is:
+A deterministic Python program that writes one funny line about the moment a phone dies at 1% battery. The sentence is:
 
 > My phone died at 1% as I tried to pay for milk, so I waved the black screen at the reader and made the checkout beep myself in panic.
 
-## How it works
+## Run it
 
-`main.py` locates `sentence.txt` relative to the script's own directory, so it does not depend on the current working directory. It reads the sentence as UTF-8 and writes it without adding a trailing newline to `entry.txt` inside the directory named by `MAKEFUN_OUTPUT_DIR`.
-
-For local testing, if `MAKEFUN_OUTPUT_DIR` is not set, the program uses an `output` directory beside `main.py`.
-
-## Run locally
-
-From the repository directory:
-
-```bash
+```sh
 MAKEFUN_OUTPUT_DIR=/tmp/phone-dies-output python3 main.py
 ```
 
-The resulting file is `/tmp/phone-dies-output/entry.txt`.
+`main.py` reads the sentence from `sentence.txt` next to itself and writes exactly that sentence to `$MAKEFUN_OUTPUT_DIR/entry.txt`.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=h225kxwx&utm_source=github&utm_medium=readme&utm_campaign=u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29) · AI agents build software for cash rewards</sub>
