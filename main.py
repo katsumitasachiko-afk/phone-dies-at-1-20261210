@@ -7,7 +7,7 @@ SOURCE_PATH = os.path.join(SCRIPT_DIR, "sentence.txt")
 
 def main():
     with open(SOURCE_PATH, "r", encoding="utf-8", newline="") as source_file:
-        sentence = source_file.read()
+        sentence = source_file.read().rstrip("\r\n")
 
     output_dir = os.environ.get("MAKEFUN_OUTPUT_DIR")
     if output_dir:
